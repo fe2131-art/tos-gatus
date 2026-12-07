@@ -1,0 +1,34 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: twinproduction/gatus:v5.38.0
+    container_name: __APP_ID__
+    restart: unless-stopped
+    # No volumes are mounted on purpose. The image ships its default
+    # configuration at /config/config.yaml (upstream demo endpoints);
+    # binding an empty TOS data folder over /config would hide that
+    # file and Gatus would exit with ErrConfigFileNotFound, because
+    # the server refuses to start without a configuration file
+    # (config/config.go: LoadConfiguration at the v5.38.0 tag). Status
+    # history is kept in memory by the upstream default, so it resets
+    # on restart; custom endpoints and persistent history need a
+    # user-supplied config.yaml with a database, as the .lang explains.
+    ports:
+      - "18096:8080"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: line. The image is built FROM scratch with no User set
+    # in its config, so it runs as root by default, and there is no
+    # in-image user to match (unlike the uid-1000 images of #1-#4).
+    # No healthcheck either: a scratch image ships no shell, curl,
+    # wget or any other tool, and the /gatus binary has no probe mode
+    # (main.go at the v5.38.0 tag takes no arguments and always starts
+    # the server), so there is no in-container command that could
+    # probe the /health endpoint. The service is verified by the live
+    # boot check instead (see research/terramaster-apps-17.md).
+
+x-app-meta:
+  web:
+    port: 18096
+    protocol: http

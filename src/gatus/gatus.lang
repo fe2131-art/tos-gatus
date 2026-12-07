@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Gatus TOS 7 Docker application.
+# File name MUST be: gatus.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus 是一款面向开发者的状态页与健康监测服务。它按计划检查端点（HTTP、DNS、ICMP、TCP、证书与域名过期），并在网页上展示其状态、响应时间与历史记录。基于 Gatus 官方 Docker 镜像（Apache-2.0 许可证）打包。默认不设身份验证；附带的配置监测上游演示端点，状态历史保存在内存中，重启后会重置。"
+
+[zh-hk]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus 是一款面向開發者的狀態頁與健康監測服務。它按計劃檢查端點（HTTP、DNS、ICMP、TCP、憑證與網域過期），並在網頁上展示其狀態、回應時間與歷史記錄。基於 Gatus 官方 Docker 映像（Apache-2.0 授權）打包。預設不設身份驗證；附帶的設定監測上游示範端點，狀態歷史儲存在記憶體中，重新啟動後會重設。"
+
+[en-us]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus is a developer-oriented status page and health monitoring service. It checks endpoints (HTTP, DNS, ICMP, TCP, certificate and domain expiry) on a schedule and shows their status, response time and history on a web page. Packaged from the official Gatus Docker image (Apache-2.0 license). No authentication is set up by default, and the shipped configuration monitors the upstream demo endpoints with status history kept in memory, so history resets on restart."
+
+[ko-kr]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus는 개발자용 상태 페이지 및 상태 모니터링 서비스입니다. 엔드포인트(HTTP, DNS, ICMP, TCP, 인증서 및 도메인 만료)를 일정에 따라 점검하고 상태, 응답 시간, 기록을 웹 페이지에 표시합니다. 공식 Gatus Docker 이미지(Apache-2.0 라이선스)를 기반으로 패키징되었습니다. 기본적으로 인증이 설정되어 있지 않으며, 제공되는 설정은 업스트림 데모 엔드포인트를 모니터링하고 상태 기록을 메모리에 보관하므로 다시 시작하면 기록이 초기화됩니다."
+
+[ja-jp]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus は開発者向けのステータスページ兼ヘルスモニタリングサービスです。エンドポイント（HTTP、DNS、ICMP、TCP、証明書とドメインの有効期限）を定期的にチェックし、状態・応答時間・履歴をウェブページに表示します。公式 Gatus Docker イメージ（Apache-2.0 ライセンス）を基にパッケージ化しました。既定では認証は設定されておらず、同梱の設定は上流のデモ用エンドポイントを監視し、状態履歴はメモリに保持されるため、再起動すると履歴はリセットされます。"
+
+[de-de]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus ist eine entwicklerorientierte Statusseite und ein Health-Monitoring-Dienst. Er prüft Endpunkte (HTTP, DNS, ICMP, TCP, Zertifikats- und Domainablauf) nach Zeitplan und zeigt Status, Antwortzeit und Verlauf auf einer Webseite an. Paketiert aus dem offiziellen Gatus-Docker-Image (Apache-2.0-Lizenz). Standardmäßig ist keine Authentifizierung eingerichtet, und die mitgelieferte Konfiguration überwacht die Demo-Endpunkte des Upstreams, wobei der Statusverlauf im Speicher gehalten wird und sich bei einem Neustart zurücksetzt."
+
+[fr-fr]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus est une page de statut et un service de surveillance de santé orientés développeurs. Il vérifie les endpoints (HTTP, DNS, ICMP, TCP, expiration des certificats et des domaines) selon un planning et affiche leur statut, leur temps de réponse et leur historique sur une page web. Package créé à partir de l'image Docker officielle de Gatus (licence Apache-2.0). Aucune authentification n'est configurée par défaut, et la configuration livrée surveille les endpoints de démonstration de l'amont avec un historique conservé en mémoire, qui est donc réinitialisé au redémarrage."
+
+[it-it]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus è una pagina di stato e un servizio di monitoraggio della salute orientato agli sviluppatori. Controlla gli endpoint (HTTP, DNS, ICMP, TCP, scadenza di certificati e domini) secondo una pianificazione e mostra stato, tempo di risposta e cronologia su una pagina web. Pacchetto basato sull'immagine Docker ufficiale di Gatus (licenza Apache-2.0). Per impostazione predefinita non è configurata alcuna autenticazione e la configurazione fornita monitora gli endpoint dimostrativi upstream con la cronologia conservata in memoria, che viene quindi azzerata a ogni riavvio."
+
+[es-es]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus es una página de estado y un servicio de monitorización de salud orientado a desarrolladores. Comprueba endpoints (HTTP, DNS, ICMP, TCP, caducidad de certificados y dominios) según un horario y muestra su estado, tiempo de respuesta e historial en una página web. Empaquetado a partir de la imagen Docker oficial de Gatus (licencia Apache-2.0). No hay autenticación configurada por defecto, y la configuración incluida monitoriza los endpoints de demostración del proyecto con el historial guardado en memoria, por lo que el historial se reinicia al reiniciar."
+
+[hu-hu]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "A Gatus fejlesztőknek készült állapotoldal és állapotfigyelő szolgáltatás. Ütemezetten ellenőrzi a végpontokat (HTTP, DNS, ICMP, TCP, tanúsítvány- és domainlejárat), és azok állapotát, válaszidejét és előzményeit egy weboldalon mutatja. A hivatalos Gatus Docker-kép (Apache-2.0 licenc) alapján csomagolva. Alapértelmezés szerint nincs hitelesítés beállítva, és a mellékelt konfiguráció az upstream demo végpontjait figyeli, az állapotelőzményeket pedig memóriában tárolja, így azok újraindításkor törlődnek."
+
+[pl-pl]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus to zorientowana na programistów strona statusu i usługa monitorowania kondycji. Sprawdza punkty końcowe (HTTP, DNS, ICMP, TCP, wygaśnięcie certyfikatów i domen) zgodnie z harmonogramem i pokazuje ich status, czas odpowiedzi oraz historię na stronie internetowej. Spakietowana z oficjalnego obrazu Docker Gatus (licencja Apache-2.0). Domyślnie nie skonfigurowano uwierzytelniania, a dołączona konfiguracja monitoruje demonstracyjne punkty końcowe projektu, przechowując historię statusów w pamięci, więc historia resetuje się po ponownym uruchomieniu."
+
+[tr-tr]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus, geliştiricilere yönelik bir durum sayfası ve sağlık izleme hizmetidir. Uç noktaları (HTTP, DNS, ICMP, TCP, sertifika ve alan adı süresi) zamanlanmış olarak denetler ve durumlarını, yanıt sürelerini ve geçmişlerini bir web sayfasında gösterir. Resmî Gatus Docker görüntüsünden (Apache-2.0 lisansı) paketlenmiştir. Varsayılan olarak kimlik doğrulama ayarlı değildir ve birlikte gelen yapılandırma, yukarı akışın demo uç noktalarını izlerken durum geçmişini bellekte tutar, bu nedenle geçmiş yeniden başlatmada sıfırlanır."
+
+[ru-ru]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus — это страница состояния и служба мониторинга работоспособности для разработчиков. Она проверяет конечные точки (HTTP, DNS, ICMP, TCP, истечение сертификатов и доменов) по расписанию и показывает их состояние, время отклика и историю на веб-странице. Собрана из официального Docker-образа Gatus (лицензия Apache-2.0). По умолчанию аутентификация не настроена, а поставляемая конфигурация отслеживает демонстрационные конечные точки проекта, храня историю состояний в памяти, поэтому при перезапуске история сбрасывается."
+
+[pt-pt]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "O Gatus é uma página de estado e um serviço de monitorização de saúde orientado para programadores. Verifica endpoints (HTTP, DNS, ICMP, TCP, expiração de certificados e domínios) de acordo com um horário e mostra o seu estado, tempo de resposta e histórico numa página web. Empacotado a partir da imagem Docker oficial do Gatus (licença Apache-2.0). Não há autenticação configurada por predefinição, e a configuração incluída monitoriza os endpoints de demonstração do projeto com o histórico guardado em memória, pelo que o histórico é reposto ao reiniciar."
+
+[cs-cz]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus je stavová stránka a služba sledování stavu určená pro vývojáře. Plánovaně kontroluje koncové body (HTTP, DNS, ICMP, TCP, vypršení certifikátů a domén) a jejich stav, dobu odezvy a historii zobrazuje na webové stránce. Zabalen z oficiálního Docker obrazu Gatus (licence Apache-2.0). Ve výchozím nastavení není nastavena žádná autentizace a dodaná konfigurace monitoruje ukázkové koncové body projektu, přičemž historie stavu je uchovávána v paměti, takže se po restartu vynuluje."
+
+[da-dk]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus er en statusside og sundhedsovervågningstjeneste rettet mod udviklere. Den kontrollerer endpoints (HTTP, DNS, ICMP, TCP, certifikat- og domæneudløb) efter en tidsplan og viser deres status, svartid og historik på en webside. Pakket fra det officielle Gatus Docker-image (Apache-2.0-licens). Der er som standard ikke konfigureret nogen godkendelse, og den medfølgende konfiguration overvåger projektets demo-endpoints med statushistorikken gemt i hukommelsen, så historikken nulstilles ved genstart."
+
+[nl-nl]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus is een statuspagina en gezondheidsmonitoringsdienst voor ontwikkelaars. Hij controleert endpoints (HTTP, DNS, ICMP, TCP, verloop van certificaten en domeinen) volgens een schema en toont hun status, responstijd en geschiedenis op een webpagina. Verpakt vanuit de officiële Gatus Docker-image (Apache-2.0-licentie). Standaard is er geen authenticatie ingesteld en de meegeleverde configuratie bewaakt de demo-endpoints van het project, waarbij de statusgeschiedenis in het geheugen wordt bewaard, zodat de geschiedenis bij een herstart wordt gewist."
+
+[nb-no]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus er en statusside og helsetjeneste for overvåking rettet mot utviklere. Den sjekker endepunkter (HTTP, DNS, ICMP, TCP, utløp av sertifikater og domener) etter en tidsplan og viser status, responstid og historikk på en nettside. Pakket fra det offisielle Gatus Docker-bildet (Apache-2.0-lisens). Som standard er ingen autentisering satt opp, og den medfølgende konfigurasjonen overvåker prosjektets demoendepunkter med statushistorikk lagret i minnet, slik at historikken nullstilles ved omstart."
+
+[sv-se]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus är en statussida och hälsotjänst för övervakning riktad till utvecklare. Den kontrollerar slutpunkter (HTTP, DNS, ICMP, TCP, certifikat- och domänutgång) enligt ett schema och visar deras status, svarstid och historik på en webbsida. Paketerad från den officiella Gatus Docker-avbildningen (Apache-2.0-licens). Som standard är ingen autentisering konfigurerad, och den medföljande konfigurationen övervakar projektets demo-slutpunkter med statushistoriken lagrad i minnet, så historiken nollställs vid omstart."
+
+[el-gr]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Το Gatus είναι μια σελίδα κατάστασης και υπηρεσία παρακολούθησης υγείας για προγραμματιστές. Ελέγχει τελικά σημεία (HTTP, DNS, ICMP, TCP, λήξη πιστοποιητικών και domain) σύμφωνα με χρονοδιάγραμμα και εμφανίζει την κατάστασή τους, τον χρόνο απόκρισης και το ιστορικό τους σε μια ιστοσελίδα. Συσκευασμένο από την επίσημη εικόνα Docker του Gatus (άδεια Apache-2.0). Από προεπιλογή δεν έχει ρυθμιστεί έλεγχος ταυτότητας και η παρεχόμενη διαμόρφωση παρακολουθεί τα δοκιμαστικά τελικά σημεία του έργου με το ιστορικό κατάστασης αποθηκευμένο στη μνήμη, οπότε το ιστορικό μηδενίζεται κατά την επανεκκίνηση."
+
+[ro-ro]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus este o pagină de stare și un serviciu de monitorizare a sănătății orientat către dezvoltatori. Verifică endpointuri (HTTP, DNS, ICMP, TCP, expirarea certificatelor și a domeniilor) conform unui program și le arată starea, timpul de răspuns și istoricul pe o pagină web. Împachetat din imaginea Docker oficială Gatus (licența Apache-2.0). În mod implicit nu este configurată nicio autentificare, iar configurația livrată monitorizează endpointurile demonstrative ale proiectului, cu istoricul stărilor păstrat în memorie, astfel încât istoricul se resetează la repornire."
+
+[th-th]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus คือหน้าสถานะและบริการตรวจสอบสุขภาพสำหรับนักพัฒนา โดยจะตรวจสอบเอนด์พอยต์ (HTTP, DNS, ICMP, TCP, การหมดอายุของใบรับรองและโดเมน) ตามกำหนดเวลา และแสดงสถานะ เวลาตอบสนอง และประวัติบนหน้าเว็บ บรรจุจากอิมเมจ Docker อย่างเป็นทางการของ Gatus (สัญญาอนุญาต Apache-2.0) โดยค่าเริ่มต้นไม่มีการตั้งค่าการยืนยันตัวตน และการกำหนดค่าที่ให้มาจะตรวจสอบเอนด์พอยต์สาธิตของโครงการโดยเก็บประวัติสถานะไว้ในหน่วยความจำ ดังนั้นประวัติจะถูกรีเซ็ตเมื่อรีสตาร์ท"
+
+[vi-vn]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus là trang trạng thái và dịch vụ giám sát sức khỏe dành cho nhà phát triển. Nó kiểm tra các endpoint (HTTP, DNS, ICMP, TCP, hết hạn chứng chỉ và tên miền) theo lịch trình và hiển thị trạng thái, thời gian phản hồi và lịch sử của chúng trên trang web. Được đóng gói từ image Docker chính thức của Gatus (giấy phép Apache-2.0). Theo mặc định không thiết lập xác thực, và cấu hình đi kèm giám sát các endpoint demo của dự án với lịch sử trạng thái lưu trong bộ nhớ, vì vậy lịch sử sẽ được đặt lại khi khởi động lại."
+
+[id-id]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus adalah halaman status dan layanan pemantauan kesehatan yang berorientasi pada pengembang. Layanan ini memeriksa endpoint (HTTP, DNS, ICMP, TCP, kedaluwarsa sertifikat dan domain) sesuai jadwal dan menampilkan status, waktu respons, serta riwayatnya di halaman web. Dikemas dari image Docker resmi Gatus (lisensi Apache-2.0). Secara default tidak ada autentikasi yang disiapkan, dan konfigurasi bawaan memantau endpoint demo proyek dengan riwayat status disimpan di memori, sehingga riwayat akan direset saat restart."
+
+[ar-sa]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus is a developer-oriented status page and health monitoring service. It checks endpoints (HTTP, DNS, ICMP, TCP, certificate and domain expiry) on a schedule and shows their status, response time and history on a web page. Packaged from the official Gatus Docker image (Apache-2.0 license). No authentication is set up by default, and the shipped configuration monitors the upstream demo endpoints with status history kept in memory, so history resets on restart."
+
+[he-il]
+name = "Gatus"
+auth = "__PUBLISHER__"
+descript = "Gatus is a developer-oriented status page and health monitoring service. It checks endpoints (HTTP, DNS, ICMP, TCP, certificate and domain expiry) on a schedule and shows their status, response time and history on a web page. Packaged from the official Gatus Docker image (Apache-2.0 license). No authentication is set up by default, and the shipped configuration monitors the upstream demo endpoints with status history kept in memory, so history resets on restart."
