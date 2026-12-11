@@ -5,6 +5,10 @@ services:
     image: twinproduction/gatus:v5.38.0
     container_name: __APP_ID__
     restart: unless-stopped
+    # The scratch image defines no non-root user, so the single
+    # static binary runs as root; no volumes are mounted and the
+    # package writes no files.
+    user: "0:0"
     # No volumes are mounted on purpose. The image ships its default
     # configuration at /config/config.yaml (upstream demo endpoints);
     # binding an empty TOS data folder over /config would hide that
@@ -18,9 +22,6 @@ services:
       - "18096:8080"
     environment:
       - TZ=${TZ:-Asia/Shanghai}
-    # No user: line. The image is built FROM scratch with no User set
-    # in its config, so it runs as root by default, and there is no
-    # in-image user to match (unlike the uid-1000 images of #1-#4).
     # No healthcheck either: a scratch image ships no shell, curl,
     # wget or any other tool, and the /gatus binary has no probe mode
     # (main.go at the v5.38.0 tag takes no arguments and always starts
